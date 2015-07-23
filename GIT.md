@@ -11,7 +11,7 @@ Definir as credenciais para o [GitHub](https://help.github.com/articles/caching-
 [https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
 
 ####local upstreams
-[jetheis.com]http://jetheis.com/blog/2013/02/17/using-dropbox-as-a-private-github/)
+[jetheis.com](http://jetheis.com/blog/2013/02/17/using-dropbox-as-a-private-github/)
 
 ##Problemas
 [stackoverflow](http://stackoverflow.com/questions/620253/git-push-rejected)
