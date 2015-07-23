@@ -6,3 +6,6 @@ no caso de ser necessário fazer um reset a um repositório:
 
 ##windows
 Definir as credenciais para o [GitHub](https://help.github.com/articles/caching-your-github-password-in-git/)
+
+###pós instalação
+[https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
