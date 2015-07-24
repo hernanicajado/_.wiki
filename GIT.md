@@ -13,5 +13,8 @@ Definir as credenciais para o [GitHub](https://help.github.com/articles/caching-
 ####local upstreams
 [jetheis.com](http://jetheis.com/blog/2013/02/17/using-dropbox-as-a-private-github/)
 
+###use
+http://stackoverflow.com/questions/11183788/in-a-git-repository-how-to-properly-rename-a-directory
+
 ##Problemas
 [stackoverflow](http://stackoverflow.com/questions/620253/git-push-rejected)
