@@ -20,3 +20,6 @@ http://stackoverflow.com/questions/11183788/in-a-git-repository-how-to-properly-
 
 ##Problemas
 [stackoverflow](http://stackoverflow.com/questions/620253/git-push-rejected)
+
+##Add dir not tracked with GIT
+[stackoverflow](http://stackoverflow.com/questions/4250063/how-to-gitignore-all-files-folder-in-a-folder-but-not-the-folder-itself)

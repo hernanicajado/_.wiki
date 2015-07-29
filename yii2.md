@@ -84,6 +84,11 @@ terão de ser disparados a nível global
 A flag `staticOnly` deve ser configurada no `ActiveForm`.<br>
 
 ###Interface
+####Popups
+showModalButton
+http://www.yiiframework.com/wiki/806/render-form-in-popup-via-ajax-create-and-update-with-ajax-validation-also-load-any-page-via-ajax-yii-2-0-2-3/
+
+
 ####Flashes
 ```
 SimpleHelper::setFlash('Bem-vindo de volta', 'Bem-vindo', 'fa-circle', 'success');
@@ -104,6 +109,8 @@ Podem encadear-se Flashes, mas apenas se forem de categorias diferentes. as cate
 Dentro de uma zona pJax todos os links são automáticamente capturados pela biblioteca. Para evitar este comportamento a 
 propriedade do link ou submissão deve ser acompanhada do atributo HTML5 ` data-pjax=0 `. 
 
+###plain old jax
+[forum](https://github.com/yiisoft/yii2/issues/2755)
 
 ##Mailer (SwiftMailer)
 [config at stackoverflow](http://stackoverflow.com/questions/29592790/yii2-swiftmailer-sending-email-via-remote-smtp-server-gmail)
